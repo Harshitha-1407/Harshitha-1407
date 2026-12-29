@@ -19,7 +19,7 @@ I'm a second-year Artificial Intelligence undergraduate at SAI University, Chenn
 ## Connect With Me
 - **LinkedIn:** [Harshitha Golla](https://www.linkedin.com/in/harshitha-golla-58711037b/)
 - **Email:** srimahahari1407@gmail.com
-- **Portfolio:** [My Portfolio](YOUR_VERCEL_URL)
+- **Portfolio:** [My Portfolio]((https://portfolio-hg-140707.vercel.app/))
 
 ---
 
