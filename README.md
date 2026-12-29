@@ -1,3 +1,8 @@
+<p align="center">
+  <img src="assets/banner.png" width="100%" alt="Harshitha Golla"/>
+</p>
+
+
 # Hi, I'm Harshitha Golla 👋
 
 ### AI Undergraduate | Aspiring AI Engineer
