@@ -1,5 +1,5 @@
 <p align="center">
-  <img src="assets/banner.png" width="100%" alt="Harshitha Golla"/>
+  <img src="banner.png" width="100%" alt="Harshitha Golla"/>
 </p>
 
 
