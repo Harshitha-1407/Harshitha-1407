@@ -23,8 +23,8 @@ I'm a second-year Artificial Intelligence undergraduate at SAI University, Chenn
 
 ## GitHub Analytics
 <p align="center">
-  <img src="https://github-readme-stats.vercel.app/api?username=Harshitha-1407&show_icons=true&include_all_commits=true&hide_border=true&bg_color=211512&title_color=E8D3B8&text_color=D8C2A5&icon_color=A87979&ring_color=B88B8B&border_radius=12" height="180" alt="GitHub Statistics" />
-  <img src="https://github-readme-stats.vercel.app/api/top-langs/?username=Harshitha-1407&layout=compact&hide_border=true&bg_color=211512&title_color=E8D3B8&text_color=D8C2A5&border_radius=12" height="180" alt="Top Languages" />
+  <img src="https://github-readme-stats.vercel.app/api?username=Harshitha-1407&show_icons=true&theme=dark&hide_border=true&bg_color=211512&title_color=E8D3B8&text_color=D8C2A5&icon_color=A87979" height="180" alt="GitHub Statistics" />
+  <img src="https://github-readme-stats.vercel.app/api/top-langs/?username=Harshitha-1407&layout=compact&theme=dark&hide_border=true&bg_color=211512&title_color=E8D3B8&text_color=D8C2A5" height="180" alt="Top Languages" />
 </p>
 
 <p align="center">
